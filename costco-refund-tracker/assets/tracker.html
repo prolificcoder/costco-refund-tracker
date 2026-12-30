@@ -182,7 +182,7 @@ async function canRead(){const l=await sample?.limits().catch(()=>null);return l
 $("photos").onchange=async e=>{
   const files=[...e.target.files];e.target.value="";if(!files.length||busy)return;
   if(draft)return say("Save or discard the receipt below first.");
-  const lim=await canRead();if(!lim)return say("Photo reading isn't available here. Open the page in the Claude app or on claude.ai, or type the receipt in.");
+  const lim=await canRead();if(!lim)return say("Photo reading isn't available here. Open this page in a web browser, signed in to claude.ai, or type the receipt in.");
   busy=true;$("photoBtn").style.opacity=.5;say("Reading your receipt. This can take a minute…");
   try{
     let im=await slices(files);if(im.length>lim.maxCount)im=files;

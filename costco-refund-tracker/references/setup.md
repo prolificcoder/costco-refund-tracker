@@ -35,11 +35,13 @@ Create it with `RemoteTrigger`:
 
 ## 4. What the person has to do
 
-- Turn on notifications for Claude on their phone.
+- On the computer, run `/config` in Claude Code and turn on "Push when Claude decides". The computer can be off once setup is done.
+- On the phone, install the Claude app, sign in with the same account, and allow notifications. On iPhone, check Focus modes; on Android, exempt Claude from battery optimization.
+- Open the page link in the phone's web browser, signed in to claude.ai, and bookmark it. Saved data and photo reading inside pages are documented for web and desktop, not the phone app.
 - Allow `www.costcoinsider.com` in the network settings of the environment the task uses. It is blocked by default. Without it, new sales won't load by themselves; the task warns them, and they can add photos under "Add sale pages yourself" on the page.
 
 ## 5. Test it
 
 Offer a test. With their OK, add a receipt clearly named "TEST (not a real purchase)" using an item number from the live sale and a purchase date shortly before the sale began, run the task, and read its log. Then delete the test receipt and its `alerts` records. The log shows that a push was requested, not that it arrived, so ask.
 
-Finish with the page link and tell them to open it on their phone and add each new receipt.
+Finish with the page link and tell them to open it in their phone's browser and add each new receipt.

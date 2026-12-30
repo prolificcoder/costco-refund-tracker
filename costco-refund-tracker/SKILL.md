@@ -9,10 +9,12 @@ Costco will often refund the difference when something bought at full price goes
 
 Two ways to use it:
 
-- **Quick check**: compare a receipt with the current sale, in this chat. Works on any plan with file and code tools.
-- **Full tracker**: a private page that saves receipts, plus a scheduled check that sends phone alerts. Needs a paid Claude plan, and the tools listed in `references/setup.md`.
+- **Quick check**: compare a receipt with the current sale, in this chat. Works on Free and paid plans when code execution is on.
+- **Full tracker**: a private page that saves receipts, plus a scheduled check that sends phone alerts. Needs a paid Claude plan (Pro or higher), and the tools listed in `references/setup.md`.
 
 If they only ask about a receipt or an item, do the quick check, then offer the tracker in one line. If they want tracking or alerts, first look for an existing "Costco refund tracker" page with `list_artifacts`; use it if there is one, so they don't end up with two. Otherwise read `references/setup.md` and follow it.
+
+Before setting up the tracker, tell them it needs a paid plan. Without one they lose the saved receipts, the automatic checks, the phone alerts and the reminder before a claim runs out; they can still do the quick check by hand.
 
 ## The rules
 
